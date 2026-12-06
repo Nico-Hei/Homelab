@@ -331,6 +331,7 @@ sudo apt update && sudo apt install -y texlive-full latexmk
 2. Setup PiHole and filters
 3. Setup dashboard (Homarr)
 (4. Setup Actual budget manager)
+5. Auto Update Routine
 ---
 
 If you have any questions about service configurations, errors you encountered
