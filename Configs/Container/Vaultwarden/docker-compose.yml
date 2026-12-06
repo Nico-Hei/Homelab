@@ -4,7 +4,7 @@ services:
     container_name: Vaultwarden
     restart: unless-stopped
     environment:
-      DOMAIN: "https://vw.nicoshl.de"
+      DOMAIN: "https://pwd.nicoshl.de"
     volumes:
       - /mnt/CrazyBigStorage/Container/Vaultwarden/data:/data
     networks:
