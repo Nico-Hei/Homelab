@@ -300,9 +300,10 @@ Restart ssh services `sudo systemctl restart ssh`
 `tailscale status` if server gets recognized:
 
 Activate IP forwarding:
-`sudo nano /etc/sysctl.conf` paste VMs/Gateway/Configs/systctl.conf
-
-`sudo sysctl -p`
+```
+echo "net.ipv4.ip_forward=1" | sudo tee /etc/sysctl.d/99-ipforward.conf
+sudo sysctl --system
+```
 
 ```
 sudo tailscale up \
